@@ -28,7 +28,9 @@ a,button,summary { color: inherit; text-decoration: none; -webkit-tap-highlight-
 button { border: 0; padding: 0; background: none }
 button,a { transition: color .18s, background-color .18s, transform .18s }
 [hidden]{display:none !important}
-:focus-visible { outline: 3px solid #c9750b; outline-offset: 4px }
+:focus-visible { outline: 3px solid #8b4a05; outline-offset: 4px }
+.primary :focus-visible { outline-color: #ffce74; outline-offset: -5px }
+.closing :focus-visible { outline-color: #ffce74 }
 img { display: block; max-width: 100%; height: auto }
 .wrap { width: min(100% - var(--edge) * 2, 1232px); margin-inline: auto }
 .icon { width: 21px; height: 21px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0 }
@@ -111,7 +113,7 @@ article p,.faq p { font-size:clamp(16px,1.2vw,18px); color:#344e45; line-height:
 .detail img { width:100%; margin-top:-6% }
 .help { background:#fff }
 .help .wrap { display:grid; grid-template-columns:1fr 1fr; gap: 24px }
-.codes { display:flex; gap:32px; margin:34px 0 0 -12px }
+.codes { display:flex; gap:32px; margin:34px 0 0 }
 .codes a { text-align:center; font-size:15px; font-weight:500; padding-block:6px }
 .codes img { margin-top:8px }
 .codes a:hover { transform:translateY(-2px); color:var(--pine) }

@@ -1,0 +1,14 @@
+.taste-skill/
+node_modules/
+shots/
+.DS_Store
+Thumbs.db
+*.apk
+*.zip
+*.yipai
+*.p12
+*.dpapi
+*.keystore
+*.jks
+*.db
+.env*

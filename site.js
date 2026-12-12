@@ -61,6 +61,12 @@ scan.querySelector('[data-copy]').addEventListener('click', async () => {
   }
 });
 
+// 直接下载，不等待统计请求返回。
+document.querySelectorAll('.downloads a, .codes a').forEach(link => {
+  const format = link.pathname.split('.').pop();
+  link.addEventListener('click', () => window.umami?.track('download-' + format));
+});
+
 document.querySelectorAll('.scan').forEach(button => {
   const format = button.dataset.format;
   const file = button.closest('.format').querySelector('a');
@@ -79,6 +85,7 @@ document.querySelectorAll('.scan').forEach(button => {
       ? '用手机浏览器扫码，下载后打开安装包。'
       : '用手机浏览器扫码，解压后打开 APK。';
     scan.showModal();
+    window.umami?.track('qr-open-' + format);
   });
 });
 scan.addEventListener('click', event => {

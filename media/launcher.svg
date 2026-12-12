@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>&#19968;&#25293;</title>
+  <rect id="background" width="120" height="120" fill="#155347"/>
+  <g transform="translate(16.8 16.8) scale(.72)">
+  <path id="frame" fill="#FCFCF7" d="M11 65V34a22 22 0 0 1 22-22h43L58 30H36a7 7 0 0 0-7 7v10ZM109 55v36a22 22 0 0 1-22 22H44l18-18h22a7 7 0 0 0 7-7V73Z"/>
+  <path id="horizontal" fill="#FFCB64" d="M42 51h36a9 9 0 0 1 0 18H42a9 9 0 0 1 0-18Z"/>
+  </g>
+</svg>

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software" data-radius="soft" data-buttons="arrow">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f2">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>一拍 · 手机上的截图记账本</title>
+  <meta name="description" content="导入微信或支付宝的账单截图，一拍在手机上识别每笔收支，核对后一起入账。免注册，离线可用。下载 Android 正式版。">
+  <meta property="og:title" content="一拍 · 一张截图，记下多笔账">
+  <meta property="og:description" content="导入账单截图，核对后一起入账。无需注册，账单留在自己的手机上。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wooyoohl.github.io/yipai/">
+  <meta property="og:image" content="https://wooyoohl.github.io/yipai/media/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://wooyoohl.github.io/yipai/">
+  <link rel="icon" href="./media/launcher.svg" type="image/svg+xml">
+  <link rel="preload" href="./media/type.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="skip-link" href="#top">跳到正文</a>
+      <a class="brand" href="#top" aria-label="一拍首页"><img src="./media/lockup.svg" width="98" height="36" alt="一拍"></a>
+      <nav id="menu" aria-label="主导航">
+        <a href="#guide">如何记账</a>
+        <a href="#help">安装与使用</a>
+        <a href="https://github.com/WooyoohL/yipai/releases">版本记录</a>
+        <a href="./privacy.html">隐私说明</a>
+      </nav>
+      <button class="share" type="button" data-copy hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg>
+        <span>复制链接</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="打开菜单" hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="download" data-enter>
+      <div class="wrap">
+        <div class="hero-text hero-grid">
+        <div class="hero__text">
+          <h1>一张截图，<br>记下多笔账<span class="sun">。</span></h1>
+          <p class="hero__lead">导入微信或支付宝的账单截图。<br>离线识别金额和时间，核对后一起入账。</p>
+          <aside class="wechat" hidden>
+            <p>请点微信右上角「···」，选择「在浏览器打开」后下载。也可以复制链接到手机浏览器。</p>
+            <button type="button" data-copy><span>复制链接</span></button>
+          </aside>
+          <div class="downloads btn-row">
+            <div class="format primary">
+              <a class="btn" href="https://github.com/WooyoohL/yipai/releases/latest/download/yipai.apk">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+                <span>下载 APK<small>84.8 MiB</small></span>
+              </a>
+              <button type="button" class="scan" data-format="apk" aria-haspopup="dialog" aria-label="扫码下载 APK" title="扫码下载 APK" hidden>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h2v3h-2v4m7-7v3h-1m1 4h-3"/></svg>
+              </button>
+            </div>
+            <div class="format secondary">
+              <a class="btn" href="https://github.com/WooyoohL/yipai/releases/latest/download/yipai.zip">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM15 3v5h5M9 3v2h2v2H9v2h2v2H9v2h2m-2 2h2v2H9z"/></svg>
+                <span>下载 ZIP<small>55.3 MiB</small></span>
+              </a>
+              <button type="button" class="scan" data-format="zip" aria-haspopup="dialog" aria-label="扫码下载 ZIP" title="扫码下载 ZIP" hidden>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h2v3h-2v4m7-7v3h-1m1 4h-3"/></svg>
+              </button>
+            </div>
+          </div>
+          <p class="specs">v1.0.0 <span>·</span> Android 8.0 及以上 <span>·</span> 64 位 ARM</p>
+        </div>
+
+        <div class="hero__art">
+          <div class="phone">
+            <img id="preview" src="./media/home.webp" width="1272" height="2800" alt="一拍松绿山景账本，按日期列出四笔收支" fetchpriority="high">
+          </div>
+          <div class="themes" role="group" aria-label="预览账本外观" hidden>
+            <button type="button" data-screen="home" aria-pressed="true" aria-controls="preview"><i></i>松绿</button>
+            <button type="button" data-screen="white" aria-pressed="false" aria-controls="preview"><i></i>简白</button>
+            <button type="button" data-screen="apricot" aria-pressed="false" aria-controls="preview"><i></i>暖杏</button>
+            <button type="button" data-screen="night" aria-pressed="false" aria-controls="preview"><i></i>深色</button>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide" id="guide">
+      <div class="wrap">
+        <h2>从一张截图，到一页账本</h2>
+        <div class="guide-grid">
+          <article>
+            <h3>先核对，再保存</h3>
+            <p>点「导入截图」，选好账单图片。点开任意一笔就能对照原图修改，取消勾选就能跳过。</p>
+            <div class="detail"><img loading="lazy" src="./media/review.webp" width="1272" height="2800" alt="核对账单时可以逐笔勾选"></div>
+          </article>
+          <article>
+            <h3>想查哪一笔，搜一下</h3>
+            <p>上次吃面花了多少？输入「面馆」就能找到。还可以按日期和金额筛选，查看这几笔的收支合计。</p>
+            <div class="detail"><img loading="lazy" src="./media/search.webp" width="1272" height="2800" alt="按面馆筛选账单，查看匹配的记录和合计"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="help" id="help">
+      <div class="wrap">
+        <div class="help-title">
+          <h2>安装与使用</h2>
+          <div class="codes">
+            <a href="https://github.com/WooyoohL/yipai/releases/latest/download/yipai.apk">
+              扫码下载 APK<img src="./media/qr-apk.svg" alt="" width="135" height="135" loading="lazy">
+            </a>
+            <a href="https://github.com/WooyoohL/yipai/releases/latest/download/yipai.zip">
+              扫码下载 ZIP<img src="./media/qr-zip.svg" alt="" width="135" height="135" loading="lazy">
+            </a>
+          </div>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>APK 和 ZIP 该下载哪个？</summary>
+            <p>在安卓手机上直接下载 APK，打开文件后按系统提示安装。需要转发给朋友时可以选 ZIP，解压后安装里面的 APK。两种方式得到的是同一个安装包。</p>
+          </details>
+          <details>
+            <summary>在微信里打不开下载链接怎么办？</summary>
+            <p>点微信右上角的「···」，选择「在浏览器打开」。如果看不到这个选项，点页面顶部的「复制链接」，粘贴到手机浏览器再下载。</p>
+          </details>
+          <details>
+            <summary>账单和截图会上传吗？</summary>
+            <p>一拍无需注册，也不申请联网权限。截图识别在手机上完成，账单保存在本机。<a class="link" href="./privacy.html">查看隐私说明</a></p>
+          </details>
+          <details>
+            <summary>换手机时怎样带走账单？</summary>
+            <p>卸载前，在旧手机「设置」里的「数据迁移」导出账单，把 .yipai 文件传到新手机，再从同一位置导入并核对。文件无需密码，请妥善保管。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="wrap">
+      <div class="close">
+        <h2>一拍即合</h2>
+        <a class="btn" href="#download">下载安卓版
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="legal">
+        <a class="brand" href="#top" aria-label="回到一拍首页"><img src="./media/lockup-reverse.svg" width="87" height="32" alt="一拍"></a>
+        <a href="https://github.com/WooyoohL/yipai/releases">版本记录</a>
+        <a href="./privacy.html">隐私说明</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="scan" aria-labelledby="scan-title">
+    <form method="dialog"><button class="close-dialog" aria-label="关闭" autofocus>×</button></form>
+    <h2 id="scan-title">扫码下载</h2>
+    <img id="qr" width="225" height="225" alt="">
+    <p id="scan-hint"></p>
+    <button class="copy-url" type="button" data-copy><span>复制下载链接</span></button>
+    <input class="manual" hidden readonly aria-label="下载链接">
+  </dialog>
+  <dialog id="manual-copy" aria-labelledby="manual-title">
+    <form method="dialog"><button class="close-dialog" aria-label="关闭" autofocus>×</button></form>
+    <h2 id="manual-title">请手动复制链接</h2>
+    <input class="manual" readonly aria-label="一拍官网链接" value="https://wooyoohl.github.io/yipai/">
+  </dialog>
+  <div class="status" role="status" aria-live="polite"></div>
+</body>
+</html>

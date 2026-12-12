@@ -6,6 +6,13 @@ const statusLine = document.querySelector('.status');
 const notice = document.querySelector('.wechat');
 const inWeChat = /MicroMessenger/i.test(navigator.userAgent);
 
+document.addEventListener('dragstart', event => {
+  if (event.target.closest('img, a')) event.preventDefault();
+});
+document.addEventListener('contextmenu', event => {
+  if (event.target.matches('img')) event.preventDefault();
+});
+
 function openMenu(open) {
   toggle.setAttribute('aria-expanded', String(open));
   toggle.setAttribute('aria-label', open ? '关闭菜单' : '打开菜单');

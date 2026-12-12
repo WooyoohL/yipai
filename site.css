@@ -22,7 +22,9 @@
 }
 * { box-sizing: border-box }
 body,h1,h2,h3,p { margin: 0 }
-body { line-height: 1.65 }
+body { line-height: 1.65; -webkit-user-select: none; user-select: none }
+img,a { -webkit-user-drag: none }
+img { -webkit-touch-callout: none }
 button,input { font: inherit; color: inherit }
 a,button,summary { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; cursor: pointer }
 button { border: 0; padding: 0; background: none }
@@ -40,6 +42,7 @@ img { display: block; max-width: 100%; height: auto }
 .skip-link { position: fixed; left: max(var(--edge), 50% - 616px); top: 12px; z-index: 1; background: white; padding: 10px 24px; transform: translateY(-180%) }
 .skip-link:focus { transform: none }
 .nav nav { gap: clamp(24px,3vw,48px) }
+@media (min-width:901px) { .nav nav { margin-inline-end: min(4vw,64px) } }
 .nav nav a,.legal a,.brand,.menu-toggle { min-height: 44px }
 .nav nav a,.legal a { display: inline-flex; align-items: center; font-size: 15px; font-weight: 500; position: relative }
 .nav nav a::after, .legal a:not(.brand)::after { content: ''; position: absolute; inset: auto 0 4px; background: currentColor; height: 1px; transform: scaleX(0); transform-origin: left center; transition: transform .22s }
@@ -135,7 +138,7 @@ dialog h2 { font-size:22px; padding-inline:8px; margin-bottom:16px }
 dialog img { margin:auto }
 dialog p { font-size:15px; color:var(--muted); margin-block:14px 8px }
 .close-dialog { position:absolute; top:6px; right:6px; width:44px; height:44px; font-size:26px }
-.manual { width:100%; padding:10px; background:var(--paper); border:1px solid var(--line); border-radius:8px }
+.manual { width:100%; padding:10px; background:var(--paper); border:1px solid var(--line); border-radius:8px; -webkit-user-select:text; user-select:text }
 .status { position:fixed; bottom:8%; left:50%; transform:translateX(-50%); border-radius:12px; color:#fff; background:var(--pine); z-index:5; pointer-events:none }
 .status:not(:empty) { padding:10px 18px }
 @media (hover:hover) {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "notices": [
     {
       "id": "android-1-0-2",
@@ -17,11 +17,11 @@
     }
   ],
   "android": {
-    "versionCode": 4,
-    "versionName": "1.0.2",
+    "versionCode": 5,
+    "versionName": "1.0.3",
     "releaseDate": "2026-12-12",
     "releaseNotes": [
-      "修复了一些bug"
+      "应用内更新改用 CNB 下载。1.0.2 及更早版本请从一拍官网覆盖安装。"
     ]
   }
 }

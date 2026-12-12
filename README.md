@@ -8,8 +8,8 @@
 
 适用于 Android 8.0 及以上、支持 arm64-v8a 的手机。在手机浏览器中打开下载页，选择一种格式。
 
-- [下载 APK](https://cnb.cool/wooyooh/yipai/-/releases/download/v1.0.2/yipai.apk)，下载后打开安装。
-- [下载 ZIP](https://cnb.cool/wooyooh/yipai/-/releases/download/v1.0.2/yipai.zip)，先在文件管理器解压，再打开其中的 APK。
+- [下载 APK](https://cnb.cool/wooyooh/yipai/-/releases/download/v1.0.3/yipai.apk)，下载后打开安装。
+- [下载 ZIP](https://cnb.cool/wooyooh/yipai/-/releases/download/v1.0.3/yipai.zip)，先在文件管理器解压，再打开其中的 APK。
 
 两种格式包含同一份正式安装包。每版文件的 SHA-256 见对应的版本记录。首次安装请核对来源并按系统提示操作。已有正式版可直接覆盖更新，卸载前请先导出账单并确认备份可用。
 

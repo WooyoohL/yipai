@@ -2,9 +2,7 @@ const nav = document.querySelector('.nav');
 const menu = document.getElementById('menu');
 const toggle = document.querySelector('.menu-toggle');
 const scan = document.getElementById('scan');
-const manual = document.getElementById('manual-copy');
 const statusLine = document.querySelector('.status');
-const website = document.querySelector('link[rel="canonical"]').href;
 const notice = document.querySelector('.wechat');
 const inWeChat = /MicroMessenger/i.test(navigator.userAgent);
 
@@ -43,27 +41,17 @@ function showStatus(message) {
 }
 
 notice.hidden = !inWeChat;
-document.querySelectorAll('[data-copy]').forEach(button => {
-  button.hidden = false;
-  button.addEventListener('click', async () => {
-    const direct = scan.contains(button);
-    const link = direct ? scan.querySelector('input').value : website;
-    try {
-      await navigator.clipboard.writeText(link);
-      if (direct) scan.close();
-      showStatus(direct ? '下载链接已复制' : '官网链接已复制');
-    } catch {
-      const field = (direct ? scan : manual).querySelector('input');
-      if (!direct && typeof manual.showModal === 'function') manual.showModal();
-      if (typeof manual.showModal !== 'function') {
-        window.prompt('请复制链接', link);
-        return;
-      }
-      field.hidden = false;
-      field.focus();
-      field.select();
-    }
-  });
+scan.querySelector('[data-copy]').addEventListener('click', async () => {
+  const field = scan.querySelector('input');
+  try {
+    await navigator.clipboard.writeText(field.value);
+    scan.close();
+    showStatus('下载链接已复制');
+  } catch {
+    field.hidden = false;
+    field.focus();
+    field.select();
+  }
 });
 
 document.querySelectorAll('.scan').forEach(button => {
@@ -86,14 +74,12 @@ document.querySelectorAll('.scan').forEach(button => {
     scan.showModal();
   });
 });
-for (const modal of [scan, manual]) {
-  modal.addEventListener('click', event => {
-    if (event.target !== modal) return;
-    const rect = modal.getBoundingClientRect();
-    if (event.clientX < rect.left || event.clientX > rect.right ||
-        event.clientY < rect.top || event.clientY > rect.bottom) modal.close();
-  });
-}
+scan.addEventListener('click', event => {
+  if (event.target !== scan) return;
+  const rect = scan.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom) scan.close();
+});
 
 const themes = document.querySelector('.themes');
 const preview = document.getElementById('preview');

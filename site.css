@@ -35,16 +35,14 @@ img { display: block; max-width: 100%; height: auto }
 .wrap { width: min(100% - var(--edge) * 2, 1232px); margin-inline: auto }
 .icon { width: 21px; height: 21px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0 }
 .nav { position: sticky; top: 0; z-index: 4; background: var(--paper) }
-.nav .wrap,.nav nav,.brand,.share,.menu-toggle,.btn,.scan,.themes,.themes button,.close,.legal { display: flex; align-items: center }
+.nav .wrap,.nav nav,.brand,.menu-toggle,.btn,.scan,.themes,.themes button,.close,.legal { display: flex; align-items: center }
 .nav .wrap { height: var(--nav); justify-content: space-between }
 .skip-link { position: fixed; left: max(var(--edge), 50% - 616px); top: 12px; z-index: 1; background: white; padding: 10px 24px; transform: translateY(-180%) }
 .skip-link:focus { transform: none }
 .nav nav { gap: clamp(24px,3vw,48px) }
-.nav nav a,.legal a,.brand,.share,.menu-toggle { min-height: 44px }
-.nav nav a,.legal a,.share { display: inline-flex; align-items: center; font-size: 15px; font-weight: 500; position: relative }
+.nav nav a,.legal a,.brand,.menu-toggle { min-height: 44px }
+.nav nav a,.legal a { display: inline-flex; align-items: center; font-size: 15px; font-weight: 500; position: relative }
 .nav nav a::after, .legal a:not(.brand)::after { content: ''; position: absolute; inset: auto 0 4px; background: currentColor; height: 1px; transform: scaleX(0); transform-origin: left center; transition: transform .22s }
-.share { padding: 0 18px; border: 1px solid #bdcdc4; border-radius: 100px; gap: 8px; color: var(--pine) }
-.share .icon { width: 17px; height: 17px }
 .menu-toggle { display: none; width: 44px; justify-content: center }
 .hero { position:relative; isolation: isolate; overflow: hidden }
 .hero::before {
@@ -74,11 +72,11 @@ h1 { font-size: clamp(60px,6.1vw,92px); line-height: 1.23; color: #113f34; lette
 .scan { position:relative; width: 27%; min-width: 44px; border-radius: 0 18px 18px 0 }
 .scan::before { content:''; position:absolute; top:25%; left:0; height:50%; width:1px; background: currentColor; opacity: .28 }
 .scan .icon { width: 22px; height:22px; transition: transform .18s }
-.btn:active,.share:active,.scan:active { transform: scale(.96) }
+.btn:active,.scan:active { transform: scale(.96) }
 .specs { font-size:14px; margin-top:16px; color: var(--muted); font-variant-numeric: tabular-nums }
 .specs span { margin-inline: .33em }
 .wechat { margin-top: 20px; font-size: 15px; max-width: 28em }
-.wechat button,.copy-url,.link { min-height:44px; font-weight:600; color:var(--pine); text-underline-offset:5px; text-decoration:underline }
+.copy-url,.link { min-height:44px; font-weight:600; color:var(--pine); text-underline-offset:5px; text-decoration:underline }
 .wechat:not([hidden]) + .downloads { margin-top: 12px }
 .hero__art { display: grid; justify-items: center; align-content: center; gap: 22px; padding-right: 6%; animation: settle .75s ease-out }
 .phone {
@@ -142,10 +140,10 @@ dialog p { font-size:15px; color:var(--muted); margin-block:14px 8px }
 .status:not(:empty) { padding:10px 18px }
 @media (hover:hover) {
   .nav nav a:hover::after,.legal a:hover::after { transform:scaleX(1) }
-  .share:hover,.themes button:hover { background:#e9efe9 }
+  .themes button:hover { background:#e9efe9 }
   .primary:hover { background:#0d453a }
   .secondary:hover,.close .btn:hover { background:#fff }
-  .format:hover,.close .btn:hover,.share:hover { transform:translateY(-2px) }
+  .format:hover,.close .btn:hover { transform:translateY(-2px) }
   .scan:hover .icon { transform:scale(1.13) }
   .scan:hover { background:#879f902b }
   summary:hover { color:#14745f }
@@ -160,7 +158,6 @@ dialog p { font-size:15px; color:var(--muted); margin-block:14px 8px }
 @media (max-width:900px) {
   :root { --edge:clamp(20px,5.5vw,42px); --nav:66px }
   .nav .wrap { gap:12px }
-  .share { margin-left:auto; border:0; padding-inline:6px; font-size:14px }
   .nav .brand { width:84px }
   .menu-toggle { display:flex; margin-right:-9px }
   .nav nav { position:absolute; top:99%; inset-inline:0; background:var(--paper); padding:8px var(--edge) 24px; box-shadow:0 12px 20px #082c250d; gap:8px; flex-direction:column; align-items:stretch }

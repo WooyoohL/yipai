@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "notices": [
+    {
+      "id": "android-1-0-3",
+      "title": "一拍 1.0.3 已发布",
+      "content": "下载已迁至 CNB。请点下方『前往官网』，选择『下载 APK』，直接覆盖安装。请勿卸载，以免丢失账单。",
+      "publishedAt": "2026-12-12T22:34:56+08:00",
+      "expiresAt": null,
+      "important": true,
+      "platform": "android",
+      "minVersionCode": 3,
+      "maxVersionCode": 4,
+      "actionText": "前往官网",
+      "actionUrl": "https://wooyoohl.github.io/yipai/"
+    },
     {
       "id": "android-1-0-2",
       "title": "一拍 1.0.2 已发布",
@@ -17,11 +30,11 @@
     }
   ],
   "android": {
-    "versionCode": 5,
-    "versionName": "1.0.3",
+    "versionCode": 4,
+    "versionName": "1.0.2",
     "releaseDate": "2026-12-12",
     "releaseNotes": [
-      "应用内更新改用 CNB 下载。1.0.2 及更早版本请从一拍官网覆盖安装。"
+      "修复了一些bug"
     ]
   }
 }

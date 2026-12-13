@@ -15,6 +15,40 @@
   <meta property="og:image" content="https://wooyoohl.github.io/yipai/media/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://wooyoohl.github.io/yipai/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "一拍记账",
+    "alternateName": "一拍",
+    "url": "https://wooyoohl.github.io/yipai/",
+    "description": "一款支持账单截图识别的安卓记账软件，可在手机本地识别多笔交易，核对后批量记账。无需注册，支持离线使用。",
+    "applicationCategory": "FinanceApplication",
+    "applicationSubCategory": "个人记账",
+    "operatingSystem": "Android 8.0 及以上",
+    "processorRequirements": "arm64-v8a",
+    "softwareVersion": "1.0.3",
+    "inLanguage": "zh-CN",
+    "featureList": [
+      "账单截图识别",
+      "多笔交易批量记账",
+      "手机本地离线 OCR 识别",
+      "手动记账",
+      "账单搜索与统计",
+      "账单导入导出",
+      "无需注册",
+      "账单保存在手机本地",
+      "不上传账单截图"
+    ],
+    "downloadUrl": "https://cnb.cool/wooyooh/yipai/-/releases/download/v1.0.3/yipai.apk",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY",
+      "description": "目前免费试用"
+    }
+  }
+  </script>
   <link rel="icon" href="./media/launcher.svg" type="image/svg+xml">
   <link rel="preload" href="./media/type.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./site.css">
@@ -119,7 +153,11 @@
           </div>
         </div>
         <div class="faq">
-          <details open>
+          <details>
+            <summary>一拍支持哪些手机？</summary>
+            <p>支持 Android 8.0 及以上、采用 64 位 ARM 架构（arm64-v8a）的手机。</p>
+          </details>
+          <details>
             <summary>APK 和 ZIP 该下载哪个？</summary>
             <p>在安卓手机上直接下载 APK，打开文件后按系统提示安装。需要转发给朋友时可以选 ZIP，解压后安装里面的 APK。两种方式得到的是同一个安装包。</p>
           </details>
@@ -128,8 +166,24 @@
             <p>点微信右上角的「···」，选择「在浏览器打开」，再下载 APK 或 ZIP。</p>
           </details>
           <details>
+            <summary>一拍需要注册或付费吗？</summary>
+            <p>无需注册，目前可以免费试用。</p>
+          </details>
+          <details>
+            <summary>一拍支持哪些账单截图？</summary>
+            <p>可以导入微信、支付宝等应用的账单列表截图。截图时尽量保留每笔交易的名称、日期和金额，方便识别和核对。</p>
+          </details>
+          <details>
+            <summary>一张截图可以识别多笔账单吗？</summary>
+            <p>可以。点「导入截图」选好图片，核对每笔交易的金额、日期和收支方向。勾选想记的交易，一次保存。</p>
+          </details>
+          <details>
+            <summary>没有网络可以记账吗？</summary>
+            <p>可以。离线时也能识别截图、手动记账、搜索账单、查看收支合计和迁移账单。一拍只在检查更新和获取公告时联网。</p>
+          </details>
+          <details>
             <summary>账单和截图会上传吗？</summary>
-            <p>一拍无需注册，免费试用。图像识别和账单保存都在本地完成。<a class="link" href="./privacy.html">查看隐私说明</a></p>
+            <p>不会。截图识别在手机上完成，账单保存在本机。<a class="link" href="./privacy.html">查看隐私说明</a></p>
           </details>
           <details>
             <summary>换手机时怎样带走账单？</summary>

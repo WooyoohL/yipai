@@ -1,8 +1,8 @@
-# 一拍
+# 一拍记账 - 安卓截图记账软件，离线识别多笔账单
 
 [打开下载页](https://wooyoohl.github.io/yipai/) · [版本记录](https://cnb.cool/wooyooh/yipai/-/releases) · [隐私说明](https://wooyoohl.github.io/yipai/privacy.html)
 
-一拍是一款在手机上识别账单截图的 Android 记账应用。导入截图后，先核对金额、日期和收支方向，再保存到本地账本。也可以手动记账。
+一拍记账是一款在手机上识别账单截图的 Android 记账应用。导入截图后，先核对金额、日期和收支方向，再保存到本地账本。也可以手动记账。
 
 ## 安装
 
